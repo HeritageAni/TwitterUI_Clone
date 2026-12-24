@@ -1,0 +1,216 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home/X</title>
+  <link href="./src/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body class = " bg-black text-white">
+  <div class="flex container mx-auto">
+    <div class="first w-16 md:w-[70%]">
+        <div class="logo space-y-3 my-2">
+            <img src="image.png" alt="Logo" width="50" height="50">
+        </div>
+        <div class="sidebar flex items-end flex-col">
+            <ul class = "flex flex-col text-xl space-y-3 font-bold w-full">
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="text-3xl material-symbols-outlined">home</span>
+                    <span class="hidden md:block">Home</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">search</span>
+                    <span class="hidden md:block">Explore</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">notifications</span>
+                    <span class="hidden md:block">Notifications</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">robot_2</span>
+                    <span class="hidden md:block">Grok</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">lists</span>
+                    <span class="hidden md:block">Lists</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 mr-4 md:w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">book</span>
+                    <span class="hidden md:block">Bookmarks</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">communities</span>
+                    <span class="hidden md:block">Communities</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">workspace_premium</span>
+                    <span class="hidden md:block">Premium</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">account_circle</span>
+                    <span class="hidden md:block">Profile</span>
+                </li>
+                <li class = "flex justify-start items-center gap-3 w-fit p-2 hover:bg-gray-900 hover:rounded-2xl"><span class="material-symbols-outlined">add</span>
+                    <span class="hidden md:block">More</span>
+                </li>
+            </ul>
+            <div class="button w-full text-center my-4 hidden md:block justify-baseline">
+                <button class = "bg-blue-600 text-white px-10 py-2 rounded-full text-xl my-5 font-bold hover:bg-blue-400 w-3/4">Post</button>
+            </div>
+        </div>
+    </div>
+    <div class="second w-full border-2 border-x-gray-500 border-y-black">
+        <div class="top flex m-3 relative">
+            <div class="absolute w-12 h-0.5 bg-blue-600 bottom-0 left-[16%] "></div>
+            <div class="left w-1/2 flex justify-center font-bold text-lg">For You</div>
+            <div class="right w-1/2 flex justify-center font-bold text-lg">Following</div>
+            <div class="settings flex justify-center mx-2 my-1">
+                <span class="material-symbols-outlined">settings</span>
+            </div>
+        </div>
+        <div class="h-0.5 w-full bg-gray-500"></div>
+
+        <div class="whatishapp flex gap-2">
+            <div class="image my-5 rounded-full">
+                <img src="image.png" alt="Logo" width="50" height="50">
+            </div>
+            <input type="text" class="w-full bg-gray-950 text-white mx-2 h-10 my-5 outline-none text-xl rounded-full p-2" placeholder="What is happening?!">
+        </div>
+        <div class="text-blue-500 flex items-center mx-5 gap-3 text-sm my-2">
+            <span class="material-symbols-outlined">globe_asia</span>
+            <span>Everyone can reply</span>
+        </div>
+        <div class="midline flex justify-center">
+        <div class="h-0.5 w-3/4 bg-gray-500 my-2"></div>
+        </div>
+        <div class="icons text-blue-500 flex items-center mx-5 gap-3 text-sm my-1">
+            <span class="material-symbols-outlined cursor-pointer">image</span>
+            <span class="material-symbols-outlined cursor-pointer">gif_box</span>
+            <span class="material-symbols-outlined cursor-pointer">ballot</span>
+            <span class="material-symbols-outlined cursor-pointer">sentiment_satisfied</span>
+            <span class="material-symbols-outlined cursor-pointer">calendar_month</span>
+            <span class="material-symbols-outlined cursor-pointer">location_on</span>
+            <div class="button">
+                <button class = "bg-blue-600 text-white px-10 py-1 rounded-full text-sm my-3 font-bold hover:bg-blue-400 w-3/4 flex justify-center mx-5">Post</button>
+            </div>
+        </div>
+        <div class="h-0.5 w-full bg-gray-500 my-3"></div>
+        <div class="posts">
+            <div class="post space-x-2">
+                <div class="flex">
+                    <div class="image">
+                        <img src="image.png" alt="Logo" width="80" height="80" >
+                    </div>
+                    <div class="content my-3 space-y-3">
+                        <span class="font-bold hover:underline cursor-pointer text-white">a random account</span>
+                        <span class="text-gray-500">@RandomFolder . 6h</span>
+                        <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, soluta?</div>
+                        <div class="postimg m-4 ml-0">
+                            <img src="image2.jpg" alt="Meme" class="rounded-xl">
+                        </div>
+                    </div>
+                </div>
+                <div class="icons  mx-3 flex justify-around">
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">mode_comment</span>1k
+                    </div>
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">repeat</span>4.4k
+                    </div>
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">favorite</span>83k
+                    </div>
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">insert_chart</span>5.5M
+                    </div>
+                </div>
+                <div class="h-0.5 w-full bg-gray-500 my-3"></div>
+            </div>
+            <div class="post space-x-2">
+                <div class="flex">
+                    <div class="image">
+                        <img src="image.png" alt="Logo" width="80" height="80" >
+                    </div>
+                    <div class="content my-3 space-y-3">
+                        <span class="font-bold hover:underline cursor-pointer text-white">a random account2</span>
+                        <span class="text-gray-500">@RandomFolder2 . 6h</span>
+                        <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, soluta?</div>
+                        <div class="postimg m-4 ml-0">
+                            <img src="image3.jpg" alt="Meme" class="rounded-xl">
+                        </div>
+                    </div>
+                </div>
+                <div class="icons  mx-3 flex justify-around">
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">mode_comment</span>1k
+                    </div>
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">repeat</span>4.4k
+                    </div>
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">favorite</span>83k
+                    </div>
+                    <div class="icon flex items-center justify-center hover:bg-gray-800 hover:text-blue-600 hover:rounded-2xl hover:w-1/5 cursor-pointer">
+                        <span class="material-symbols-outlined">insert_chart</span>5.5M
+                    </div>
+                </div>
+                <div class="h-0.5 w-full bg-gray-500 my-3"></div>
+            </div>
+        </div>
+    </div>
+    <div class="third w-full hidden md:block">
+        <div class="search m-3">
+            <input type="text" class="w-[70%] rounded-full  bg-gray-950 text-white px-4 py-2" placeholder="Search">
+        </div>
+        <div class="whats m-4 bg-gray-950 text-white w-[70%] py-5 rounded-xl space-y-3">
+            <h1 class = "text-xl font-bold px-3">What's Happening</h1>
+            <div class="item  p-3 hover:bg-gray-800 cursor-pointer">
+                <div class = "font-bold text-sm text-gray-700">Trending in India</div>
+                <div class = "font-bold">#Orry</div>
+                <div class = "font-bold text-sm text-gray-200">40.2K Posts</div>
+            </div>
+            <div class="item  p-3 hover:bg-gray-800 cursor-pointer">
+                <div class = "font-bold text-sm text-gray-700">Trending in India</div>
+                <div class = "font-bold">#Missiles in India</div>
+                <div class = "font-bold text-sm text-gray-200">40.2K Posts</div>
+            </div>
+            <div class="item  p-3 hover:bg-gray-800 cursor-pointer">
+                <div class = "font-bold text-sm text-gray-700">Trending in India</div>
+                <div class = "font-bold">#Bollywood</div>
+                <div class = "font-bold text-sm text-gray-200">40.2K Posts</div>
+            </div>
+            <div class="seemore m-3 underline text-blue-500 hover:text-white cursor-pointer">
+                See More
+            </div>            
+        </div>
+
+        <div class="who m-4 bg-gray-950 text-white w-[70%] py-5 rounded-xl space-y-3">
+            <h1 class = "text-xl font-bold px-3">Who to Follow</h1>
+            <div class="item  p-3 hover:bg-gray-800 cursor-pointer flex justify-around">
+                <div class="profileimage">
+                    <img src="image.png" alt="ProfileImage" width="30" height="30" >
+                </div>
+                <div class="data">
+                    <div class = "font-bold">VisitMaldives</div>
+                    <div class = "font-bold text-sm text-gray-700">@visitmaldives</div>
+                    <div class = "font-bold text-sm text-gray-200">40.2K Followers</div>
+                </div>
+                <div class="button">
+                    <button class="follow bg-white text-black font-bold rounded-xl p-1 my-2 mx-2 hover:bg-gray-700 hover:text-white">Follow</button>
+                </div>
+            </div>
+           
+            <div class="item  p-3 hover:bg-gray-800 cursor-pointer flex justify-around">
+                <div class="profileimage">
+                    <img src="image.png" alt="ProfileImage" width="30" height="30" >
+                </div>
+                <div class="data">
+                    <div class = "font-bold">Richa Singh</div>
+                    <div class = "font-bold text-sm text-gray-700">@its_richa456</div>
+                    <div class = "font-bold text-sm text-gray-200">2.9K Followers</div>
+                </div>
+                <div class="button">
+                    <button class="follow bg-white text-black font-bold rounded-xl p-1 my-2 mx-2 hover:bg-gray-700 hover:text-white">Follow</button>
+                </div>
+            </div>
+
+            <div class="seemore m-3 underline text-blue-500 hover:text-white cursor-pointer">
+                See More
+            </div>
+        </div>
+    </div>
+  </div>
+</body>
+</html>
